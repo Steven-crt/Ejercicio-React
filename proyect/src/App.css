@@ -1,0 +1,266 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #1e3c72 100%);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 60px 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.contenedor {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: white;
+  padding: 80px 100px;
+  border-radius: 30px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+  min-height: calc(100vh - 120px);
+}
+
+@media (max-width: 1200px) {
+  .contenedor {
+    max-width: 95%;
+    padding: 60px 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contenedor {
+    padding: 40px 30px;
+    border-radius: 20px;
+  }
+  body {
+    padding: 30px 15px;
+  }
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 70px;
+  padding-bottom: 50px;
+  border-bottom: 4px solid #1e3c72;
+}
+
+.logo-empresa {
+  margin-bottom: 30px;
+}
+
+.logo-empresa span {
+  font-size: 100px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #1e3c72;
+  font-size: 56px;
+  margin: 0 0 20px 0;
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.2;
+}
+
+.header p {
+  color: #555;
+  font-size: 28px;
+  margin: 0;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.formulario {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 60px;
+  border-radius: 25px;
+  border: 3px solid #dee2e6;
+  margin-bottom: 60px;
+}
+
+.formulario h2 {
+  color: #1e3c72;
+  font-size: 42px;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.input-grupo {
+  display: grid;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 24px 30px;
+  border: 3px solid #dee2e6;
+  border-radius: 15px;
+  font-size: 22px;
+  transition: all 0.3s ease;
+  background-color: white;
+  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1e3c72;
+  box-shadow: 0 0 0 6px rgba(30, 60, 114, 0.15);
+  background-color: #f8f9fa;
+}
+
+input::placeholder {
+  color: #999;
+  font-size: 20px;
+}
+
+button {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  border: none;
+  padding: 24px 60px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  display: block;
+  margin: 0 auto;
+  min-width: 300px;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(30, 60, 114, 0.4);
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+}
+
+.grupo-botones {
+  display: flex;
+  gap: 25px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.grupo-botones button {
+  min-width: 200px;
+  margin: 0;
+}
+
+.lista {
+  margin-top: 60px;
+}
+
+.lista h2 {
+  color: #1e3c72;
+  font-size: 42px;
+  margin-bottom: 40px;
+  font-weight: 700;
+  text-align: center;
+  padding-bottom: 30px;
+  border-bottom: 3px solid #dee2e6;
+}
+
+.lista ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 30px;
+}
+
+.lista li {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  border: 3px solid #e9ecef;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.lista li:hover {
+  border-color: #1e3c72;
+  box-shadow: 0 15px 50px rgba(30, 60, 114, 0.2);
+  transform: translateY(-5px);
+}
+
+.paciente-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.paciente-info p {
+  margin: 0;
+  font-size: 22px;
+  color: #444;
+  padding: 15px 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 5px solid #1e3c72;
+}
+
+.paciente-info strong {
+  color: #1e3c72;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.grupo-botones button:first-child {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+}
+
+.grupo-botones button:first-child:hover {
+  background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
+  box-shadow: 0 15px 40px rgba(30, 60, 114, 0.4);
+}
+
+.grupo-botones button:last-child {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+}
+
+.grupo-botones button:last-child:hover {
+  background: linear-gradient(135deg, #c82333 0%, #dc3545 100%);
+  box-shadow: 0 15px 40px rgba(220, 53, 69, 0.4);
+}
+
+.botton-cancelar {
+  background: linear-gradient(135deg, #6c757d 0%, #495057 100%) !important;
+}
+
+.botton-cancelar:hover {
+  background: linear-gradient(135deg, #495057 0%, #6c757d 100%) !important;
+  box-shadow: 0 15px 40px rgba(108, 117, 125, 0.4) !important;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 100px 40px;
+  color: #999;
+  font-size: 28px;
+  background: #f8f9fa;
+  border-radius: 20px;
+  border: 3px dashed #dee2e6;
+}
+
+.empty-state::before {
+  content: "📋";
+  font-size: 80px;
+  display: block;
+  margin-bottom: 30px;
+}

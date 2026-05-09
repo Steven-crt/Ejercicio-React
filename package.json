@@ -1,0 +1,31 @@
+{
+  "name": "ejemplojs",
+  "version": "1.0.0",
+  "description": "practicas",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "author": "Steven",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.5.0",
+    "morgan": "^1.10.1",
+    "pg": "^8.20.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Steven-crt/node.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Steven-crt/node/issues"
+  },
+  "homepage": "https://github.com/Steven-crt/node#readme"
+}
